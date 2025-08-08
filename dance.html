@@ -1,0 +1,35 @@
+<html>
+    <heah>
+        <style>
+            body{
+                background-color:azure;
+                display:flex;
+                font: size 100px;
+                justify-content:center;
+                align-items:center;
+                height: 200px;vh;
+            }
+            .dance {
+                animation:dance 0.8s infinite ease-in-out;
+                transform-origin:bottom center;
+            }
+            @keyframes dance{
+                0%{
+                    transform:rotate(-50deg)
+                    translate(0);
+                }
+                100%{
+                    transform: rotate(20deg) translateY(-30px);
+                }
+            }
+        </style>
+    </heah>
+    <body>
+        <div class="dance">
+            <p>&#x1F430;</p>
+            <p>&#x1F437;</p>
+            <p>&#x1F411;</p>
+            <p>&#x1F430;</p>
+            <p>&#x1F419;</p>
+    </body>
+</html>
